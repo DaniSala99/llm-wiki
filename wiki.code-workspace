@@ -1,0 +1,33 @@
+{
+  "folders": [
+    {
+      "name": "My-Project",
+      "path": "projects/My-Project/wiki"
+    },
+    {
+      "name": "llm-wiki-template (repo)",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "editor.wordWrap": "on",
+    "editor.lineNumbers": "off",
+    "files.defaultLanguage": "markdown",
+    "foam.files.exclude": [
+      "**/.git/**",
+      "**/raw/**",
+      "**/.drive_ids.json",
+      "**/.obsidian/**",
+      "**/tools/**",
+      "**/.devcontainer/**"
+    ],
+    "foam.links.wiki-link.highlighting.enabled": true,
+    "foam.graph.titleMaxLength": 50
+  },
+  "extensions": {
+    "recommendations": [
+      "foam.foam-vscode",
+      "yzhang.markdown-all-in-one"
+    ]
+  }
+}

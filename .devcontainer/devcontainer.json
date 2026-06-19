@@ -1,0 +1,36 @@
+{
+  "name": "LLM Wiki Agent",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "lts"
+    }
+  },
+  "postCreateCommand": "npm install -g @anthropic-ai/claude-code && pip install google-api-python-client google-auth",
+  "remoteEnv": {
+    "ANTHROPIC_API_KEY": "${localEnv:ANTHROPIC_API_KEY}"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "foam.foam-vscode",
+        "yzhang.markdown-all-in-one",
+        "davidanson.vscode-markdownlint"
+      ],
+      "settings": {
+        "editor.wordWrap": "on",
+        "editor.lineNumbers": "off",
+        "files.defaultLanguage": "markdown",
+        "foam.files.exclude": [
+          "**/.git/**",
+          "**/node_modules/**",
+          "**/raw/**",
+          "**/.drive_ids.json"
+        ],
+        "foam.links.wiki-link.highlighting.enabled": true,
+        "foam.graph.titleMaxLength": 50,
+        "markdown.extension.toc.updateOnSave": false
+      }
+    }
+  }
+}
